@@ -1,0 +1,1 @@
+if you like `Lucario Theme for VS Code`, please give it a star ⭐
