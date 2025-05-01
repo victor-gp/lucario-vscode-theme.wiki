@@ -6,4 +6,4 @@ Welcome to the lucario-vscode-theme wiki!
 
 ## Maintenance
 
-- [How to cut a release](./maintenance/How-to-cut-a-release)
+- [How to cut a release](maintenance/How-to-cut-a-release)
