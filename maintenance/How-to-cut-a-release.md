@@ -62,7 +62,7 @@
 - [ ] Wait until the update shows up on [the VS Marketplace extension page](https://marketplace.visualstudio.com/items?itemName=victor-gp.lucario-theme).
 - [ ] Update `Lucario Theme` on VS Code and validate that the changes are all included.
 
-### Restore the project state
+### Restore project state
 
 - [ ] Add [an Unreleased section](#annex-2-unreleased-section-template) at the top of the Changelog.
 - [ ] Pop any stash you created in the Pre steps.
@@ -71,7 +71,7 @@
 
 ### Annex 1: Criteria for bumping versions
 
-[The project's criteria for bumping versions](//todo) are not really SemVer.
+[The project's criteria for bumping versions](#todo) are not really SemVer.
 
 ### Annex 2: Unreleased section template
 
