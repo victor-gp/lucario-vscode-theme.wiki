@@ -38,7 +38,7 @@
 
     ```sh
     git push
-    git push tag vX.Y.Z
+    git push origin tag vX.Y.Z
     ```
 
 ## GitHub Actions workflow
