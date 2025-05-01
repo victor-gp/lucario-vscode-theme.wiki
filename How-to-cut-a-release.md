@@ -1,4 +1,4 @@
-[The `delivery` GitHub Actions workflow](https://github.com/victor-gp/lucario-vscode-theme/actions) does most of the heavy lifting but there are some things that should be handled before & after so everything goes as planned. This document covers those.
+[The `delivery` GitHub Actions workflow](https://github.com/victor-gp/lucario-vscode-theme/actions) does most of the heavy lifting but you should handle some things before & after. This document covers them.
 
 ## Pre
 
