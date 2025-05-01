@@ -34,7 +34,7 @@
 
 ### Trigger the GHA workflow
 
-- [ ] Push the tag, by name better than with `push --tags`:
+- [ ] Push the tag, by name better than with a blanket `push --tags`:
 
     ```sh
     git push
