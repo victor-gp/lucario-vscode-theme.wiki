@@ -50,12 +50,20 @@
 
 ## Post
 
+### Finalize the release
+
 - [ ] Check that [the workflow](https://github.com/victor-gp/lucario-vscode-theme/actions) worked correctly.
   - Ensure that the 'Publish to Visual Studio Marketplace' step finished correctly. Look at the `vsce` command output in the logs.
   - On [the VS Marketplace](https://marketplace.visualstudio.com/items?itemName=victor-gp.lucario-theme), the 'Version' field remains stale for a while but the 'Last updated' timestamp is reflected immediately.
 - [ ] Review [the GitHub draft release](https://github.com/victor-gp/lucario-vscode-theme/releases), go on its Edit page and hit publish.
+
+### Test the new version
+
 - [ ] Wait until the update shows up on [the VS Marketplace extension page](https://marketplace.visualstudio.com/items?itemName=victor-gp.lucario-theme).
 - [ ] Update `Lucario Theme` on VS Code and validate that the changes are all included.
+
+### Restore the project state
+
 - [ ] Add [an Unreleased section](#annex-2-unreleased-section-template) at the top of the Changelog.
 - [ ] Pop any stash you created in the Pre steps.
 
